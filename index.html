@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Завдання з setInterval</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      background: #f6f8fa;
+      color: #333;
+    }
+
+    h1 {
+      text-align: center;
+    }
+
+    section {
+      background: white;
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 30px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    button {
+      padding: 8px 14px;
+      font-size: 15px;
+      background: #007bff;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #0056b3;
+    }
+
+    #box {
+      width: 50px;
+      height: 50px;
+      background-color: tomato;
+      position: relative;
+      top: 10px;
+      left: 0;
+      transition: 0.2s;
+    }
+
+    #target {
+      position: absolute;
+      top: 200px;
+      left: 100px;
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h1> setInterval</h1>
+
+  <!-- Завдання 1 -->
+  <section id="task1">
+    <h2>Завдання 1: Таймер інтервалу</h2>
+    <p>Виводить повідомлення щосекунди, а після 5 повідомлень — зупиняється.</p>
+    <button onclick="startTask1()">Запустити</button>
+  </section>
+
+  <!-- Завдання 2 -->
+  <section id="task2">
+    <h2>Завдання 2: Анімація елементів</h2>
+    <p>Квадрат рухається вправо і змінює розмір.</p>
+    <div id="box"></div>
+    <br>
+    <button onclick="startTask2()">Запустити анімацію</button>
+  </section>
+
+  <!-- Завдання 3 -->
+  <section id="task3">
+    <h2>Завдання 3: Інтерактивна гра</h2>
+    <p>Натискай на кнопку, щоб набирати очки! Гра триває 10 секунд.</p>
+    <h3>Очки: <span id="score">0</span></h3>
+    <button id="target" onclick="clickTarget()">Натисни мене!</button>
+  </section>
+<script src="./js.js"></script>
+</body>
+</html>
